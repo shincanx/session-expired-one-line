@@ -1,0 +1,1 @@
+Build an entry for the make.fun bounty 'Your Session Has Expired: The One-Line Version That Hurts' (https://make.fun/c/u-azazex-your-session-has-expired-the-one-line-6bbcc24e): a program that writes one line of at most 199 characters rewriting the 'your session has expired, please log in again' notice to be as funny and as painful as possible, to /output/entry.txt.
